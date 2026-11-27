@@ -1,4 +1,4 @@
-# version: 1
+# version: 4
 # Virus Guard signature database (SHA-256 hashes + text signatures)
 sha256:0011430fd3f4e2585bbb57827754c10b7ef5cc431b199a376d3de8677077737b
 sha256:001c95efbeb05d1dd63c4f39fa523898034bde9c33f7000a1cb0a7ba0af56a13
